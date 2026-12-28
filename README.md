@@ -4,7 +4,7 @@ I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering an
 
 <p align="center">
 <a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><img src="assets/card-robot.gif" width="49%" alt="Ball-following robot: follows a moving ball, stops 30 cm behind it and steers around what its LiDAR sees. ROS 2 on a Raspberry Pi 5."></a>
-<a href="https://github.com/NileshRanjan404/terrarover-ros2"><img src="assets/card-rover.svg" width="49%" alt="TerraROVER: a six-wheel rover in Gazebo. A Kalman filter fuses odometry and IMU data, and Nav2 drives it to goals."></a>
+<a href="https://github.com/NileshRanjan404/terrarover-ros2"><img src="assets/card-terrarover.gif" width="49%" alt="TerraROVER: a six-wheel rover in Gazebo. A Kalman filter fuses odometry and IMU data, and Nav2 drives it to goals."></a>
 </p>
 <p align="center">
 <a href="https://github.com/NileshRanjan404/SLAM-and-Manipulation"><img src="assets/card-arm.svg" width="49%" alt="Navigation and arm control: a Nav2 waypoint patrol, and an inverse kinematics solver I derived by hand for a 4-joint arm."></a>
