@@ -3,12 +3,12 @@
 I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering and Materials Science with a minor in Electrical Engineering. The portrait above is the front of my ball-following robot, redrawn in dots from a photo.
 
 <p align="center">
-<a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><img src="assets/robot.gif" width="49%" alt="Ball-following robot: follows a moving ball, stops 30 cm behind it and steers around what its LiDAR sees. ROS 2 on a Raspberry Pi 5."></a>
-<a href="https://github.com/NileshRanjan404/terrarover-ros2"><img src="assets/rover.svg" width="49%" alt="TerraROVER: a six-wheel rover in Gazebo. A Kalman filter fuses odometry and IMU data, and Nav2 drives it to goals."></a>
+<a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><img src="assets/card-robot.gif" width="49%" alt="Ball-following robot: follows a moving ball, stops 30 cm behind it and steers around what its LiDAR sees. ROS 2 on a Raspberry Pi 5."></a>
+<a href="https://github.com/NileshRanjan404/terrarover-ros2"><img src="assets/card-rover.svg" width="49%" alt="TerraROVER: a six-wheel rover in Gazebo. A Kalman filter fuses odometry and IMU data, and Nav2 drives it to goals."></a>
 </p>
 <p align="center">
-<a href="https://github.com/NileshRanjan404/SLAM-and-Manipulation"><img src="assets/arm.svg" width="49%" alt="Navigation and arm control: a Nav2 waypoint patrol, and an inverse kinematics solver I derived by hand for a 4-joint arm."></a>
-<a href="https://github.com/NileshRanjan404/Eureka-lite-WiDS"><img src="assets/hopper.svg" width="49%" alt="Eureka-lite: a project I mentor, where students train MuJoCo robots with reward functions written by an LLM."></a>
+<a href="https://github.com/NileshRanjan404/SLAM-and-Manipulation"><img src="assets/card-arm.svg" width="49%" alt="Navigation and arm control: a Nav2 waypoint patrol, and an inverse kinematics solver I derived by hand for a 4-joint arm."></a>
+<a href="https://github.com/NileshRanjan404/Eureka-lite-WiDS"><img src="assets/card-hopper.svg" width="49%" alt="Eureka-lite: a project I mentor, where students train MuJoCo robots with reward functions written by an LLM."></a>
 </p>
 
 <p align="center">
