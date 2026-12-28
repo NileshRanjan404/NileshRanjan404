@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay, focusing on planning and control, state estimation, sensor fusion, perception, and deep RL with sim-to-real transfer.">
+<img src="assets/banner.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay, focusing on planning and control, state estimation, sensor fusion, perception, and deep RL with sim-to-real transfer.">
 
-I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering and Materials Science with a minor in Electrical Engineering. The portrait above is the front of my ball-following robot, redrawn in dots from a photo.
+I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering and Materials Science with a minor in Electrical Engineering. The robot above is my ball follower, redrawn in dots from a photo.
 
 <p align="center">
 <a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><img src="assets/card-robot.gif" width="49%" alt="Ball-following robot: follows a moving ball, stops 30 cm behind it and steers around what its LiDAR sees. ROS 2 on a Raspberry Pi 5."></a>
