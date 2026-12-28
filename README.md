@@ -1,6 +1,6 @@
 <a href="https://nileshranjan404.github.io/"><img src="assets/banner.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay, focusing on planning and control, state estimation, sensor fusion, perception, and deep RL with sim-to-real transfer."></a>
 
-<h3 align="center"><a href="https://nileshranjan404.github.io/">Play with my robot in 3D: it chases your cursor</a></h3>
+<h3 align="center"><a href="https://nileshranjan404.github.io/">See my interactive 3D page</a></h3>
 
 I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering and Materials Science with a minor in Electrical Engineering. The robot above is my ball follower, redrawn in dots from a photo.
 
