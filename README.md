@@ -10,14 +10,14 @@ I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering an
 <a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><img src="assets/demo-ball-follower.gif" width="100%" alt="Real footage of the robot following a yellow ball carried by an RC car"></a>
 <h3>Ball-following robot</h3>
 <p>A car-like robot that follows a moving ball and steers around obstacles. It scores 18 possible paths, 20 times a second, against live LiDAR data.</p>
-<p><sub>ROS 2 Jazzy, Python, C++, OpenCV, Raspberry Pi 5</sub></p>
+<p><sub>ROS 2, Python, C++, OpenCV, Raspberry Pi</sub></p>
 <p><a href="https://github.com/NileshRanjan404/obstacle-avoidance-target-following"><b>Code and demo</b></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/NileshRanjan404/terrarover-ros2"><img src="assets/demo-terrarover.gif" width="100%" alt="Simulation footage of TerraROVER driving to a goal, with its map and front camera"></a>
 <h3>TerraROVER</h3>
 <p>A six-wheel Mars rover in simulation that maps the terrain and drives itself to a goal. A 35 Hz Kalman filter combines odometry and IMU data.</p>
-<p><sub>ROS 2 Jazzy, Nav2, Gazebo, robot_localization</sub></p>
+<p><sub>ROS 2, Nav2, Gazebo, RViz</sub></p>
 <p><a href="https://github.com/NileshRanjan404/terrarover-ros2"><b>Code and demo</b></a></p>
 </td>
 </tr>
@@ -33,7 +33,7 @@ I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering an
 
 ## Technologies
 
-| | |
+| Area | Tools I use |
 | --- | --- |
 | **Robotics** | ROS 2, Nav2, Gazebo, MoveIt 2, Kalman filters |
 | **Vision and learning** | OpenCV, PyTorch, MuJoCo, Gymnasium |
