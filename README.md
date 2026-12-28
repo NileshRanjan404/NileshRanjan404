@@ -1,4 +1,4 @@
-<a href="https://nileshranjan404.github.io/"><img src="assets/banner.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay, focusing on planning and control, state estimation, sensor fusion, perception, and deep RL with sim-to-real transfer."></a>
+<a href="https://nileshranjan404.github.io/"><img src="assets/banner-cursor.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay, focusing on planning and control, state estimation, sensor fusion, perception, and deep RL with sim-to-real transfer. Click to open the interactive version."></a>
 
 <h3 align="center"><a href="https://nileshranjan404.github.io/">See my interactive 3D page</a></h3>
 
