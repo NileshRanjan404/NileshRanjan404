@@ -29,7 +29,7 @@ I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering an
 
 - **[Rover navigation and arm control](https://github.com/NileshRanjan404/SLAM-and-Manipulation):** a Nav2 waypoint patrol, and an inverse kinematics solver I derived by hand for a 4-joint arm.
 - **[Eureka-lite](https://github.com/NileshRanjan404/Eureka-lite-WiDS):** a four-week project I designed and mentor, where students train MuJoCo robots with rewards written by an LLM.
-- **[Learning to play Space Invaders](https://github.com/NileshRanjan404/deep-rl-space-invaders):** a DQN agent that averaged 261 points in training, against 142 for random play. The repo also has my earlier reinforcement learning notebooks.
+- **[Learning to play Space Invaders](https://github.com/NileshRanjan404/deep-rl-space-invaders):** a DQN agent trained for 1,000,000 steps. It averages 684 points a game in testing, against 152 for random play. The repo also has my earlier reinforcement learning notebooks.
 
 ## Technologies
 
