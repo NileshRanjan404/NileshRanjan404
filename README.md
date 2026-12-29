@@ -1,4 +1,4 @@
-<a href="https://nileshranjan404.github.io/"><img src="assets/banner-lidar.svg" width="100%" alt="Nilesh Ranjan Bharti. Robotics at IIT Bombay: planning and control, state estimation, perception. 20 Hz obstacle planner and 30 cm target gap on the ball follower, 35 Hz Kalman filter on TerraROVER. Opens my interactive page."></a>
+<a href="https://nileshranjan404.github.io/"><img src="assets/banner-robots.svg" width="100%" alt="Nilesh Ranjan Bharti. I build robots at IIT Bombay: planning and control, state estimation, perception. 20 Hz obstacle planner and 30 cm target gap on the ball follower, 35 Hz Kalman filter on TerraROVER. Opens my interactive page."></a>
 
 I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering and Materials Science with a minor in Electrical Engineering. I build robots and the software that drives them. At the moment I'm also mentoring a project on reinforcement learning for simulated robots.
 
@@ -29,6 +29,7 @@ I'm a second-year B.Tech. student at IIT Bombay, in Metallurgical Engineering an
 
 - **[Rover navigation and arm control](https://github.com/NileshRanjan404/SLAM-and-Manipulation):** a Nav2 waypoint patrol, and an inverse kinematics solver I derived by hand for a 4-joint arm.
 - **[Eureka-lite](https://github.com/NileshRanjan404/Eureka-lite-WiDS):** a four-week project I designed and mentor, where students train MuJoCo robots with rewards written by an LLM.
+- **[Object-seeking robot](https://github.com/NileshRanjan404/yolov8-object-seeking-robot):** a simulated robot that searches for an object you name, measures its distance with a depth camera, drives to it and stops. It builds on a course YOLOv8 detector.
 - **[Learning to play Space Invaders](https://github.com/NileshRanjan404/deep-rl-space-invaders):** a DQN agent trained for 1,000,000 steps. It averages 684 points a game in testing, against 152 for random play. The repo also has my earlier reinforcement learning notebooks.
 
 ## Technologies
